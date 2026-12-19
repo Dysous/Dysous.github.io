@@ -602,3 +602,11 @@ footer a:hover{opacity:1;text-decoration:underline}
   *,*:before,*:after{animation:none!important;transition:none!important}
   .stream>*+*:before{transform:scaleX(1)}
 }
+
+/* ——— hidden until Noah's own words and photos exist ———————————
+   Dec 2026: Noah would rather show nothing than placeholder text, so the
+   draft boxes and empty photo slots are hidden on the live page. They stay
+   in index.html as markers; filling a slot (swap .draft for .voice, or the
+   slot-frame for the real image) makes it show again. Delete this rule to
+   bring every placeholder back. */
+.draft,.media-slot:has(> .slot-frame){display:none}
